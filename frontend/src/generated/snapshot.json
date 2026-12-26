@@ -1,23 +1,25 @@
 {
-  "latest_fetched_at": "2026-12-26T14:01:54.937Z",
+  "latest_fetched_at": "2026-12-26T14:54:30.758Z",
   "registered": {
-    "status": "awaiting_source_file",
-    "as_on": null,
-    "count": 0,
-    "sha256": null
+    "status": "loaded",
+    "file": "List_of_NBFCs_and_ARCs_registered_with_the_RBI.XLSX",
+    "as_on": "September 30, 2026",
+    "count": 8529,
+    "sha256": "a4cc08d8da6d5c3c71b71b635d441de4b32b3147add6578747b21ba0af1d19a0"
   },
   "cancelled": {
-    "status": "awaiting_source_file",
-    "as_on": null,
-    "count": 0,
-    "sha256": null
+    "status": "loaded",
+    "file": "List_of_NBFCs_and_ARCs_whose_CoR_has_been_cancelled_by_the_RBI.XLSX",
+    "as_on": "September 30, 2026",
+    "count": 6780,
+    "sha256": "9417eca64094970bedfd43652395fc4971d10a31ef61adc6c29e2740853fe077"
   },
   "alerts": {
     "status": "loaded",
     "source": "live_fetch",
     "as_on": "November 19, 2025",
     "count": 95,
-    "sha256": "7008f1f520897087e96c4d00eed0b94af255ea1131fd26856652a181eb0b2263"
+    "sha256": "fc27f5b9757557f5db0568448cd8c9d7cc013ad0e6e15cf23c78b04200db65f8"
   },
   "penalties": {
     "status": "loaded",

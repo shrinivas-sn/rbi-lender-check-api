@@ -89,49 +89,45 @@ async function readWorkbookRows(filePath, requiredHints = []) {
   const ExcelJS = require('exceljs');
   const wb = new ExcelJS.Workbook();
   await wb.xlsx.readFile(filePath);
-  const sheet = wb.worksheets[0];
-  if (!sheet) throw new Error(`No worksheet found in ${filePath}`);
+  // RBI puts a merged title row above the real header, and the registered file
+  // keeps ARCs on a second sheet. Read every sheet named for a current list.
+  const sheets = wb.worksheets.filter((s, i) => i === 0 || /^arcs$/i.test(s.name.trim()));
+  if (!sheets.length) throw new Error(`No worksheet found in ${filePath}`);
 
-  let headerRowIdx = -1;
-  let headers = [];
   let asOn = null;
+  const allHeaders = new Set();
+  const rows = [];
 
-  sheet.eachRow({ includeEmpty: false }, (row, rowNumber) => {
-    const values = row.values.slice(1).map(cellText);
-    const joined = values.join(' ');
-    if (!asOn) {
-      const m = joined.match(/as on\s+(\d{2}[./-]\d{2}[./-]\d{4}|[A-Za-z]+\s+\d{1,2},\s+\d{4})/i);
-      if (m) asOn = m[1].trim();
-    }
-    if (headerRowIdx === -1 && values.filter(Boolean).length >= 2) {
-      const lower = joined.toLowerCase();
-      const matched = requiredHints.length === 0 || requiredHints.some((h) => lower.includes(h));
-      if (matched) {
-        headerRowIdx = rowNumber;
-        headers = values.map((v, i) => v || `col_${i + 1}`);
+  for (const sheet of sheets) {
+    let headers = null;
+    sheet.eachRow({ includeEmpty: false }, (row) => {
+      const values = Array.from(row.values.slice(1), cellText);
+      const joined = values.join(' ');
+      if (!asOn) {
+        const m = joined.match(/as on\s+(\d{2}[./-]\d{2}[./-]\d{4}|[A-Za-z]+\s+\d{1,2},\s+\d{4})/i);
+        if (m) asOn = m[1].trim();
       }
-    }
-  });
-
-  if (headerRowIdx === -1) {
-    throw new Error(`Could not locate header row in ${filePath}`);
+      if (!headers) {
+        const distinct = new Set(values.filter(Boolean));
+        const lower = joined.toLowerCase();
+        if (distinct.size >= 2 && (!requiredHints.length || requiredHints.some((h) => lower.includes(h)))) {
+          headers = values.map((v, i) => v || `col_${i + 1}`);
+          headers.forEach((h) => allHeaders.add(h));
+        }
+        return;
+      }
+      // Data rows start with a serial number; this drops footnotes.
+      if (!/^\d+$/.test(values[0] || '')) return;
+      const rec = {};
+      headers.forEach((h, i) => {
+        rec[h] = values[i] ?? null;
+      });
+      rows.push(sanitizeRow(rec));
+    });
+    if (!headers) throw new Error(`Could not locate header row in ${filePath} (${sheet.name})`);
   }
 
-  const rows = [];
-  sheet.eachRow({ includeEmpty: false }, (row, rowNumber) => {
-    if (rowNumber <= headerRowIdx) return;
-    const values = row.values.slice(1).map(cellText);
-    if (!values.some(Boolean)) return;
-    const rec = {};
-    for (let i = 0; i < headers.length; i++) {
-      const h = headers[i];
-      if (!h) continue;
-      rec[h] = values[i] ?? null;
-    }
-    rows.push(sanitizeRow(rec));
-  });
-
-  return { as_on: asOn, headers: headers.filter((h) => !/e-?mail/i.test(h)), rows };
+  return { as_on: asOn, headers: [...allHeaders].filter((h) => !/e-?mail/i.test(h)), rows };
 }
 
 function findSourceFile(patterns) {

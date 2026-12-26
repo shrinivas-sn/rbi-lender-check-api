@@ -121,7 +121,7 @@ function createLenderService(options = {}) {
     // 1. Registered (match name or CIN)
     for (const row of reg.rows || []) {
       const name = getField(row, ['name', 'company', 'nbfc']);
-      const cin = getField(row, ['cin']);
+      const cin = getField(row, ['cin', 'corporate identification']);
       const mCin = cin ? matchText(cin, qNorm) : null;
       const mName = name ? matchText(name, qNorm) : null;
       const matchType = mCin === 'exact' || mName === 'exact' ? 'exact' : mCin || mName;
@@ -216,7 +216,7 @@ function createLenderService(options = {}) {
     if (reg.status === 'awaiting_source_file') {
       throw new ApiError(404, 'DATA_PENDING', 'Registered NBFC list is awaiting manual XLSX file download from RBI.');
     }
-    const row = (reg.rows || []).find((r) => getField(r, ['cin']).toUpperCase() === cin);
+    const row = (reg.rows || []).find((r) => getField(r, ['cin', 'corporate identification']).toUpperCase() === cin);
     if (!row) {
       throw new ApiError(
         404,
