@@ -93,6 +93,11 @@
       "oneLiner": "Free, keyless REST API for Ministry of Corporate Affairs (MCA) company master lookup by CIN, name prefix, or state."
     },
     {
+      "name": "India Crime Statistics API",
+      "portal": "https://india-crime-statistics-api.vercel.app",
+      "oneLiner": "Free, keyless REST API serving checked official National Crime Records Bureau (NCRB) tables from data.gov.in with row-level provenance."
+    },
+    {
       "name": "India Criminal Law Crosswalk API",
       "portal": "https://india-criminal-law-crosswalk-api.vercel.app",
       "oneLiner": "Free, keyless REST API providing bidirectional section crosswalks across IPC 1860 <-> BNS 2023, CrPC 1973 <-> BNSS 2023, and IEA 1872 <-> BSA 2023 from…"
