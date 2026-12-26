@@ -1,0 +1,65 @@
+{
+  "manifest_version": 1,
+  "slug": "rbi-lender-check",
+  "name": "RBI Lender Check API",
+  "one_liner": "Free, keyless REST API checking lenders against Reserve Bank of India NBFC lists, the forex Alert List, and monetary penalty press releases since 2023.",
+  "category": "Finance",
+  "repo": "https://github.com/shrinivas-sn/rbi-lender-check-api",
+  "source": {
+    "name": "Reserve Bank of India (NBFC lists, forex Alert List, and monetary penalty press releases)",
+    "url": null,
+    "license": "RBI Disclaimer permits accurate reproduction without modification with appropriate acknowledgement of RBI as the source. Links to RBI pages and caching of RBI pages are omitted."
+  },
+  "not_provided": [
+    "Links to RBI website pages (omitted per RBI hyperlinking policy)",
+    "Email addresses from the RBI NBFC register (excluded for privacy)",
+    "Real-time post-snapshot NBFC cancellations between quarterly manual XLSX refreshes",
+    "Verification that a lender or loan app is safe, legitimate, or fraud-free when not found",
+    "Loan app ownership mapping or app-store verification"
+  ],
+  "stack": {
+    "runtime": "node22",
+    "backend": "express5",
+    "frontend": "react18-vite5",
+    "storage": "committed-json"
+  },
+  "deploy": {
+    "portal_url": "https://rbi-lender-check-api.vercel.app",
+    "api_base_url": "https://rbi-lender-check-api.vercel.app",
+    "health_path": "/health",
+    "warmup_path": "/v1/meta"
+  },
+  "routes": [
+    { "path": "/", "base": "portal", "kind": "page" },
+    { "path": "/docs", "base": "portal", "kind": "page" },
+    { "path": "/playground", "base": "portal", "kind": "page" },
+    { "path": "/guides", "base": "portal", "kind": "page" },
+    { "path": "/status", "base": "portal", "kind": "page" },
+    { "path": "/about", "base": "portal", "kind": "page" },
+    { "path": "/v1/lenders/check?q=Alpari", "base": "api", "kind": "api" },
+    { "path": "/v1/cancelled", "base": "api", "kind": "api" },
+    { "path": "/v1/alerts", "base": "api", "kind": "api" },
+    { "path": "/v1/penalties?year=2026", "base": "api", "kind": "api" },
+    { "path": "/v1/stats", "base": "api", "kind": "api" },
+    { "path": "/v1/meta", "base": "api", "kind": "api" },
+    { "path": "/health", "base": "api", "kind": "api" }
+  ],
+  "submission": {
+    "terms": ["RBI NBFC", "lender check", "RBI penalty", "cancelled NBFC", "India fintech"],
+    "targets": [
+      {
+        "repo": "public-apis/public-apis",
+        "pr": null,
+        "row": {
+          "title": "RBI Lender Check",
+          "url": "https://rbi-lender-check-api.vercel.app/docs",
+          "description": "Check lenders against RBI NBFC register, cancelled list, alert list and penalties",
+          "category": "Finance",
+          "auth": "No",
+          "https": "Yes",
+          "cors": "Yes"
+        }
+      }
+    ]
+  }
+}

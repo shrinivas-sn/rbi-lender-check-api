@@ -1,0 +1,481 @@
+{
+  "as_on": "November 19, 2025",
+  "fetched_at": "2026-12-26T13:22:38.470Z",
+  "rows": [
+    {
+      "sr_no": "1",
+      "name": "Alpari",
+      "website": "https://alpari.com"
+    },
+    {
+      "sr_no": "2",
+      "name": "Anyfx",
+      "website": "https://anyfx.in"
+    },
+    {
+      "sr_no": "3",
+      "name": "Ava Trade",
+      "website": "https://www.avatrade.com"
+    },
+    {
+      "sr_no": "4",
+      "name": "Binomo",
+      "website": "https://binomoidr.com/in"
+    },
+    {
+      "sr_no": "5",
+      "name": "eToro",
+      "website": "https://www.etoro.com"
+    },
+    {
+      "sr_no": "6",
+      "name": "Exness",
+      "website": "https://www.exness.com"
+    },
+    {
+      "sr_no": "7",
+      "name": "Expert Option",
+      "website": "https://expertoption.com"
+    },
+    {
+      "sr_no": "8",
+      "name": "FBS",
+      "website": "https://fbs.com"
+    },
+    {
+      "sr_no": "9",
+      "name": "FinFxPro",
+      "website": "https://finfxpro.com"
+    },
+    {
+      "sr_no": "10",
+      "name": "Forex.com",
+      "website": "https://www.forex.com"
+    },
+    {
+      "sr_no": "11",
+      "name": "Forex4money",
+      "website": "https://www.forex4money.com"
+    },
+    {
+      "sr_no": "12",
+      "name": "Foxorex",
+      "website": "https://foxorex.com"
+    },
+    {
+      "sr_no": "13",
+      "name": "FTMO",
+      "website": "https://ftmo.com/en"
+    },
+    {
+      "sr_no": "14",
+      "name": "FVP Trade",
+      "website": "https://fvpt-uk.com"
+    },
+    {
+      "sr_no": "15",
+      "name": "FXPrimus",
+      "website": "https://fxprimus.com"
+    },
+    {
+      "sr_no": "16",
+      "name": "FX Street",
+      "website": "https://www.fxstreet.com"
+    },
+    {
+      "sr_no": "17",
+      "name": "FXCM",
+      "website": "https://www.fxcm.com"
+    },
+    {
+      "sr_no": "18",
+      "name": "FxNice",
+      "website": "https://fx-nice.net"
+    },
+    {
+      "sr_no": "19",
+      "name": "FXTM",
+      "website": "https://www.forextime.com"
+    },
+    {
+      "sr_no": "20",
+      "name": "HotForex",
+      "website": "https://www.hotforex.com"
+    },
+    {
+      "sr_no": "21",
+      "name": "ibell Markets",
+      "website": "https://ibellmarkets.com"
+    },
+    {
+      "sr_no": "22",
+      "name": "IC Markets",
+      "website": "https://www.icmarkets.com"
+    },
+    {
+      "sr_no": "23",
+      "name": "iFOREX",
+      "website": "https://www.iforex.in"
+    },
+    {
+      "sr_no": "24",
+      "name": "IG Markets",
+      "website": "https://www.ig.com"
+    },
+    {
+      "sr_no": "25",
+      "name": "IQ Option",
+      "website": "https://iq-option.com"
+    },
+    {
+      "sr_no": "26",
+      "name": "NTS Forex Trading",
+      "website": "https://ntstradingrobot.com"
+    },
+    {
+      "sr_no": "27",
+      "name": "OctaFX",
+      "website": "https://octaindia.net"
+    },
+    {
+      "sr_no": "28",
+      "name": "Olymp Trade",
+      "website": "https://olymptrade.com"
+    },
+    {
+      "sr_no": "29",
+      "name": "TD Ameritrade",
+      "website": "https://www.tdameritrade.com"
+    },
+    {
+      "sr_no": "30",
+      "name": "TP Global FX",
+      "website": "https://www.tpglobalfx.com"
+    },
+    {
+      "sr_no": "31",
+      "name": "Trade Sight FX",
+      "website": "https://tradesightfx.co.in"
+    },
+    {
+      "sr_no": "32",
+      "name": "Urban Forex",
+      "website": "https://www.urbanforex.com"
+    },
+    {
+      "sr_no": "33",
+      "name": "XM",
+      "website": "https://www.xm.com"
+    },
+    {
+      "sr_no": "34",
+      "name": "XTB",
+      "website": "https://www.xtb.com"
+    },
+    {
+      "sr_no": "35",
+      "name": "Quotex",
+      "website": "https://quotex.com"
+    },
+    {
+      "sr_no": "36",
+      "name": "FX Western",
+      "website": "https://www.fxwestern.com"
+    },
+    {
+      "sr_no": "37",
+      "name": "Pocket Option",
+      "website": "https://pocketoption.com"
+    },
+    {
+      "sr_no": "38",
+      "name": "Tickmill",
+      "website": "https://www.tickmill.com"
+    },
+    {
+      "sr_no": "39",
+      "name": "Cabana Capitals",
+      "website": "https://www.cabanacapitals.com"
+    },
+    {
+      "sr_no": "40",
+      "name": "Vantage Markets",
+      "website": "https://www.vantagemarkets.com"
+    },
+    {
+      "sr_no": "41",
+      "name": "VT Markets",
+      "website": "https://www.vtmarkets.com"
+    },
+    {
+      "sr_no": "42",
+      "name": "Iron Fx",
+      "website": "https://www.ironfx.com"
+    },
+    {
+      "sr_no": "43",
+      "name": "Infinox",
+      "website": "https://www.infinox.com"
+    },
+    {
+      "sr_no": "44",
+      "name": "BD Swiss",
+      "website": "https://global.bdswiss.com"
+    },
+    {
+      "sr_no": "45",
+      "name": "FP Markets",
+      "website": "https://www.fpmarkets.com"
+    },
+    {
+      "sr_no": "46",
+      "name": "MetaTrader 4",
+      "website": "https://www.metatrader4.com"
+    },
+    {
+      "sr_no": "47",
+      "name": "MetaTrader 5",
+      "website": "https://www.metatrader5.com"
+    },
+    {
+      "sr_no": "48",
+      "name": "Pepperstone",
+      "website": "https://pepperstone.com"
+    },
+    {
+      "sr_no": "49",
+      "name": "QFX Markets",
+      "website": "https://qfxmarkets.com/"
+    },
+    {
+      "sr_no": "50",
+      "name": "2WinTrade",
+      "website": "https://www.2wintrade.com/"
+    },
+    {
+      "sr_no": "51",
+      "name": "Guru Trade7 Limited",
+      "website": "https://www.gurutrade7.com/"
+    },
+    {
+      "sr_no": "52",
+      "name": "Bric Trade",
+      "website": "https://www.brictrade.com/"
+    },
+    {
+      "sr_no": "53",
+      "name": "Rubik Trade",
+      "website": "https://www.rubiktrade.com/"
+    },
+    {
+      "sr_no": "54",
+      "name": "Dream Trade",
+      "website": "Mobile Application"
+    },
+    {
+      "sr_no": "55",
+      "name": "Mini Trade",
+      "website": "Mobile Application"
+    },
+    {
+      "sr_no": "56",
+      "name": "Trust Trade",
+      "website": "Mobile Application"
+    },
+    {
+      "sr_no": "57",
+      "name": "Admiral Market",
+      "website": "https://admiralmarkets.com"
+    },
+    {
+      "sr_no": "58",
+      "name": "BlackBull",
+      "website": "https://blackbull.com"
+    },
+    {
+      "sr_no": "59",
+      "name": "Easy Markets",
+      "website": "https://www.easymarkets.com"
+    },
+    {
+      "sr_no": "60",
+      "name": "Enclave FX",
+      "website": "https://enclavefx.com"
+    },
+    {
+      "sr_no": "61",
+      "name": "Finowiz Fintech Limited",
+      "website": "https://finowiz.com"
+    },
+    {
+      "sr_no": "62",
+      "name": "FX SmartBull",
+      "website": "https://www.fxsmartbull.com"
+    },
+    {
+      "sr_no": "63",
+      "name": "Fx Tray Market",
+      "website": "https://www.fxtray.com"
+    },
+    {
+      "sr_no": "64",
+      "name": "Forex4you",
+      "website": "https://www.forex4you.com"
+    },
+    {
+      "sr_no": "65",
+      "name": "GoDo FX",
+      "website": "https://www.godofx.com"
+    },
+    {
+      "sr_no": "66",
+      "name": "Growing Capital Services Ltd.",
+      "website": "https://www.growingcapital.uk"
+    },
+    {
+      "sr_no": "67",
+      "name": "HF Markets",
+      "website": "https://www.hfm.com"
+    },
+    {
+      "sr_no": "68",
+      "name": "HYCM Capital Markets",
+      "website": "https://hycm.com"
+    },
+    {
+      "sr_no": "69",
+      "name": "JGCFX",
+      "website": "https://jgcfx.com"
+    },
+    {
+      "sr_no": "70",
+      "name": "Just Markets",
+      "website": "https://justmarkets.com"
+    },
+    {
+      "sr_no": "71",
+      "name": "PU Prime",
+      "website": "https://in.puprime.com"
+    },
+    {
+      "sr_no": "72",
+      "name": "Real Gold Capital Ltd.",
+      "website": "https://www.realgoldcapitals.com"
+    },
+    {
+      "sr_no": "73",
+      "name": "TNFX",
+      "website": "https://tnfx.co"
+    },
+    {
+      "sr_no": "74",
+      "name": "Ya Markets",
+      "website": "https://www.yamarkets.com"
+    },
+    {
+      "sr_no": "75",
+      "name": "Gate Trade",
+      "website": "Mobile Application"
+    },
+    {
+      "sr_no": "76",
+      "name": "Ranger Capital",
+      "website": "https://www.rangercapital.net"
+    },
+    {
+      "sr_no": "77",
+      "name": "TDFX",
+      "website": "https://www.tdfx.exchange"
+    },
+    {
+      "sr_no": "78",
+      "name": "Inefex",
+      "website": "https://www.inefex.com/international"
+    },
+    {
+      "sr_no": "79",
+      "name": "YorkerFX",
+      "website": "https://yorkermarkets.com"
+    },
+    {
+      "sr_no": "80",
+      "name": "Growline",
+      "website": "https://grow-line.org"
+    },
+    {
+      "sr_no": "81",
+      "name": "Think Markets",
+      "website": "https://www.thinkmarkets.com"
+    },
+    {
+      "sr_no": "82",
+      "name": "Smart Prop Trader",
+      "website": "https://www.smartproptrader.com"
+    },
+    {
+      "sr_no": "83",
+      "name": "FundedNext",
+      "website": "https://fundednext.com"
+    },
+    {
+      "sr_no": "84",
+      "name": "Weltrade",
+      "website": "https://www.weltrade.com"
+    },
+    {
+      "sr_no": "85",
+      "name": "FreshForex",
+      "website": "https://freshforex.com"
+    },
+    {
+      "sr_no": "86",
+      "name": "FX Road",
+      "website": "https://www.fxroad.com"
+    },
+    {
+      "sr_no": "87",
+      "name": "DBG Markets",
+      "website": "https://www.dbgmarketsglobal.com"
+    },
+    {
+      "sr_no": "88",
+      "name": "Plusonetrade",
+      "website": "https://www.plusonetrade.com"
+    },
+    {
+      "sr_no": "89",
+      "name": "Starnet FX",
+      "website": "https://www.starnetfx.com"
+    },
+    {
+      "sr_no": "90",
+      "name": "CapPlace",
+      "website": "https://www.capplace.com"
+    },
+    {
+      "sr_no": "91",
+      "name": "Mirrox",
+      "website": "https://www.mirrox.com"
+    },
+    {
+      "sr_no": "92",
+      "name": "Fusion Markets",
+      "website": "https://www.fusionmarkets.com"
+    },
+    {
+      "sr_no": "93",
+      "name": "Trive",
+      "website": "https://www.trive.com"
+    },
+    {
+      "sr_no": "94",
+      "name": "NXG Markets",
+      "website": "https://www.nxgmarkets.com"
+    },
+    {
+      "sr_no": "95",
+      "name": "Nord FX",
+      "website": "https://www.nordfx.com"
+    }
+  ]
+}
