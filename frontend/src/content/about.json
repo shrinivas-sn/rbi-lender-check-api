@@ -1,0 +1,12 @@
+{
+  "summary": "Why the RBI Lender Check API exists: check lenders against RBI NBFC lists, the forex Alert List, and penalty releases, who built it, and how to report issues.",
+  "problem": "Reserve Bank of India NBFC registration and cancellation lists are distributed as large spreadsheets, while the forex Alert List and monetary penalty press releases sit on separate archive pages. Checking a lender name across all four sources takes manual searching.",
+  "whyBuilt": "I built this API so developers can search RBI registered NBFCs, cancelled NBFCs, the forex Alert List, and monetary penalty releases from one keyless JSON endpoint with clear list dates. It never marks an unmatched name as fake or safe.",
+  "audiences": [
+    "Fintech and lending compliance developers",
+    "Consumer-protection and journalism researchers",
+    "Payment risk engineers"
+  ],
+  "howMade": "The forex Alert List and monthly monetary penalty press releases since January 2023 are parsed directly from Reserve Bank of India public pages without storing links to RBI. Registered and cancelled NBFC spreadsheets are ingested locally from owner-downloaded official XLSX files with email columns stripped.",
+  "updated": "2026-12-26"
+}
