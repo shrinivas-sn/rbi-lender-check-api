@@ -19,7 +19,7 @@ const ENDPOINTS = [
   'GET /v1/meta',
 ];
 
-const CACHE_OK = 'public, max-age=0, s-maxage=86400, stale-while-revalidate=604800';
+const CACHE_OK = 'public, max-age=0, s-maxage=86400, stale-while-revalidate=604800, stale-if-error=604800';
 const distDir = path.resolve(__dirname, '..', '..', 'frontend', 'dist');
 const PAGES = ['/', '/docs', '/playground', '/guides', '/status', '/about'];
 
@@ -54,7 +54,7 @@ function createApp(options = {}) {
           legacyHeaders: false,
           handler: (req, res) => {
             res.setHeader('Cache-Control', 'no-store');
-            return res.status(429).json({
+            return res.set('Retry-After', String(Math.ceil((req.rateLimit.resetTime - Date.now()) / 1000))).status(429).json({
               success: false,
               error: {
                 code: 'RATE_LIMITED',
