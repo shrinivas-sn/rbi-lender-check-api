@@ -98,7 +98,7 @@ export default function AboutPage() {
             <h2>{`More free India data APIs by ${person.name}`}</h2>
             <ul className="plain">
               {portfolio.map((p) => (
-                <li key={p.portal}><a href={p.portal}>{p.name}</a> — {p.oneLiner}</li>
+                <li key={p.portal}><a href={p.portal}>{p.name}</a> — {p.oneLiner}{p.category ? ` (${p.category})` : ''}</li>
               ))}
             </ul>
           </section>

@@ -1,3 +1,4 @@
+import { withMoreApis } from './more-apis.mjs';
 import { readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -9,7 +10,11 @@ const IDENTITY = JSON.parse(readFileSync(join(CONTENT_DIR, 'identity.json'), 'ut
 const MANIFEST = JSON.parse(readFileSync(join(CONTENT_DIR, '..', '..', '..', 'api.json'), 'utf8'));
 const DATA_DATE = JSON.parse(readFileSync(join(CONTENT_DIR, '..', '..', '..', 'data', 'meta.json'), 'utf8')).latest_fetched_at.slice(0, 10);
 
-export function buildLlmsTxt(siteUrl) {
+export function buildLlmsTxt(...args) {
+  return withMoreApis(baseLlmsTxt(...args));
+}
+
+function baseLlmsTxt(siteUrl) {
   return [
     `# ${SITE_NAME}`,
     '',
