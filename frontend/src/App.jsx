@@ -1,3 +1,4 @@
+import Credit from './components/Credit';
 import RelatedApis from './components/RelatedApis';
 import { Route, Routes } from 'react-router-dom';
 import Footer from './components/Footer';
@@ -27,6 +28,7 @@ export default function App({ origin }) {
           <Route path="*" element={<NotFoundPage />} />
         </Routes>
       </main>
+      <Credit />
       <RelatedApis />
       <Footer />
     </div>
